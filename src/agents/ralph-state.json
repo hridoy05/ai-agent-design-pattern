@@ -1,0 +1,24 @@
+
+{
+  "goal": "Build an authentication module",
+  "tasks": [
+    {
+      "id": "task-1",
+      "description": "Implement user signup",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "task-2",
+      "description": "Implement user login",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "id": "task-3",
+      "description": "Implement refresh token",
+      "status": "pending",
+      "attempts": 0
+    }
+  ]
+}
